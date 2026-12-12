@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Adventure &amp; the Outdoors | Sterling King</title>
+    <!-- My stylesheet, written from scratch (no Bootstrap on this page) -->
+    <link rel="stylesheet" href="scratch.css">
+</head>
+<body>
+
+    <!-- Div 1: fixed navigation, with links back to the professional pages -->
+    <div class="topnav">
+        <a href="../index.html" title="Back to my professional home page">Home</a>
+        <a href="../resume.html" title="My résumé">Résumé</a>
+        <a href="#video" title="Jump to the video">Video</a>
+        <a href="#data" title="Jump to the Tableau graph">Data</a>
+        <a href="snake.html" title="Play my Snake game">Snake Game</a>
+    </div>
+
+    <!-- Div 2: banner -->
+    <div class="banner">
+        <h1 id="top">Adventure &amp; the Outdoors</h1>
+        <p>Beaches, cities, campfires, and everything in between</p>
+    </div>
+
+    <!-- Div 3: main content wrapper -->
+    <div class="content">
+
+        <!-- Div 4: intro block -->
+        <div class="block">
+            <h2>Why Adventure?</h2>
+            <img class="photo-right" src="../images/beach.jpg" alt="Sterling sitting on a sandy beach under palm trees" width="260" height="408">
+            <p>Growing up in Bahrain, Spain, and Singapore, and visiting more than 40 countries, gave me a love for getting outside and exploring. Whether it's a beach in Hawaii or Times Square on New Year's Eve, the best memories usually start with saying yes to the trip.</p>
+            <p>Jump to: <a href="#checklist">my trip checklist</a>, <a href="#video">a favorite video</a>, or <a href="#data">some solar data</a>.</p>
+            <div class="clear"></div>
+        </div>
+
+        <!-- Div 5: nested list (unordered lists inside an ordered list) -->
+        <div class="block" id="checklist">
+            <h2>My Trip Checklist</h2>
+            <ol>
+                <li>Plan the trip
+                    <ul>
+                        <li>Pick a destination</li>
+                        <li>Check the weather</li>
+                        <li>Book flights or map the drive</li>
+                    </ul>
+                </li>
+                <li>Pack the essentials
+                    <ul>
+                        <li>Water and snacks</li>
+                        <li>Sunscreen and a hat</li>
+                        <li>Phone charger</li>
+                    </ul>
+                </li>
+                <li>Go explore
+                    <ul>
+                        <li>Try the local food</li>
+                        <li>Talk to people who live there</li>
+                        <li>Take a few photos</li>
+                    </ul>
+                </li>
+            </ol>
+        </div>
+
+        <!-- Div 6: embedded YouTube video -->
+        <div class="block" id="video">
+            <h2>A Favorite: Outdoor Boys</h2>
+            <p>Outdoor Boys is a YouTube channel about camping, survival, and outdoor adventures.</p>
+            <div class="video-wrap">
+                <iframe src="https://www.youtube.com/embed/iys_pmJSp9M" title="Outdoor Boys YouTube video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <!-- Div 7: live, interactive Tableau graph -->
+        <div class="block" id="data">
+            <h2>Solar Energy Around the World</h2>
+            <p>I work in residential solar, so here's a live, interactive Tableau dashboard on global solar electricity generation. Hover and click to explore it.</p>
+            <iframe class="tableau-frame" src="https://public.tableau.com/views/GlobalSolarEnergyElectricityGeneration/SolarEnergyOverview?:embed=y&amp;:showVizHome=no&amp;:showTabs=y&amp;:display_count=n" title="Interactive Tableau dashboard of global solar electricity generation" allowfullscreen></iframe>
+        </div>
+
+        <!-- Div 8: link to the AI web app -->
+        <div class="block callout">
+            <h2>Take a Break: Play Snake</h2>
+            <p>I built a neon, Tron-style Snake game with AI. The more you eat, the longer and faster you get.</p>
+            <p><a class="game-button" href="snake.html">&#9654; Play Snake</a></p>
+        </div>
+
+        <p style="text-align: center;"><a href="#top">Back to Top</a></p>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2026 Sterling King &middot; <a href="../index.html">Professional site</a> &middot; <a href="../resume.html">Résumé</a></p>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+/* custom.css - my overrides on top of Bootstrap (loaded after Bootstrap so these win) */
+
+:root {
+    --sk-navy: #0b2a4a;
+    --sk-teal: #1f6f8b;
+    --sk-gold: #f2b134;
+    --sk-cream: #f7f4ee;
+}
+
+body {
+    background-color: var(--sk-cream);
+    color: #2b3e50;
+}
+
+h1, h2, h3, .navbar-brand {
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    font-weight: 700;
+}
+
+.navbar {
+    background-color: var(--sk-navy) !important;
+}
+
+.navbar .nav-link:hover {
+    color: var(--sk-gold) !important;
+}
+
+.hero {
+    background: linear-gradient(135deg, var(--sk-navy), var(--sk-teal));
+    color: #ffffff;
+    padding: 90px 0 70px;
+}
+
+.hero .lead {
+    color: var(--sk-gold);
+}
+
+.hero-photo {
+    width: 240px;
+    height: 320px;
+    object-fit: cover;
+    border: 6px solid #ffffff;
+    border-radius: 1rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.section-title {
+    color: var(--sk-navy);
+    border-bottom: 3px solid var(--sk-gold);
+    display: inline-block;
+    padding-bottom: 4px;
+    margin-bottom: 1.5rem;
+}
+
+.btn-gold {
+    background-color: var(--sk-gold);
+    color: var(--sk-navy);
+    font-weight: 600;
+}
+
+.btn-gold:hover {
+    background-color: #ffffff;
+    color: var(--sk-navy);
+}
+
+.card {
+    border: none;
+    box-shadow: 0 4px 14px rgba(11, 42, 74, 0.08);
+}
+
+.card-img-top {
+    height: 320px;
+    object-fit: cover;
+}
+
+.timeline-item {
+    border-left: 4px solid var(--sk-teal);
+    padding-left: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.timeline-item .dates {
+    color: var(--sk-teal);
+    font-style: italic;
+}
+
+.skill-badge {
+    background-color: var(--sk-navy);
+    color: #ffffff;
+    font-weight: 500;
+    padding: 0.5em 0.9em;
+    margin: 0 0.4rem 0.5rem 0;
+}
+
+footer {
+    background-color: var(--sk-navy);
+    color: #d9e4ec;
+}
+
+footer a {
+    color: var(--sk-gold);
+}

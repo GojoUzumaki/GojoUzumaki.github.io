@@ -1,0 +1,168 @@
+/* scratch.css - written from scratch for my scratch page (no Bootstrap) */
+
+/* 1. Page background and default font */
+body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    color: #2a2a2a;
+    background-color: #e9efe4;
+    background-image: linear-gradient(180deg, #dfe9d6 0%, #f4f1e8 100%);
+}
+
+/* 2. Headings: font family and color */
+h1, h2, h3 {
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    color: #2f4f2f;
+}
+
+/* 3. Links */
+a {
+    color: #b3541e;
+}
+
+a:hover {
+    color: #2f4f2f;
+    text-decoration: underline;
+}
+
+/* 4. Top navigation div (fixed) */
+.topnav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 50px;
+    line-height: 50px;
+    background-color: #2f4f2f;
+    text-align: center;
+    z-index: 10;
+}
+
+.topnav a {
+    color: #f4f1e8;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    margin: 0 16px;
+    text-decoration: none;
+}
+
+.topnav a:hover {
+    color: #f2b134;
+}
+
+/* 5. Banner div */
+.banner {
+    margin-top: 50px;
+    padding: 70px 20px 50px;
+    text-align: center;
+    background-color: #3d6b3d;
+}
+
+.banner h1 {
+    color: #ffffff;
+    font-size: 46px;
+    margin: 0 0 10px;
+}
+
+.banner p {
+    color: #f2d98a;
+    font-size: 20px;
+    font-style: italic;
+    margin: 0;
+}
+
+/* 6. Content blocks */
+.content {
+    width: 85%;
+    max-width: 960px;
+    margin: 30px auto;
+}
+
+.block {
+    background-color: #ffffff;
+    border: 1px solid #c9d6bf;
+    border-radius: 8px;
+    padding: 20px 30px;
+    margin-bottom: 30px;
+}
+
+/* 7. Floated photo */
+.photo-right {
+    float: right;
+    width: 260px;
+    margin: 0 0 15px 25px;
+    border: 4px solid #2f4f2f;
+    border-radius: 6px;
+}
+
+.clear {
+    clear: both;
+}
+
+/* 8. Responsive embeds (YouTube and Tableau) */
+.video-wrap {
+    position: relative;
+    width: 100%;
+    padding-top: 56.25%;   /* 16:9 */
+}
+
+.video-wrap iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.tableau-frame {
+    width: 100%;
+    height: 720px;
+    border: 0;
+}
+
+/* 9. Callout and button for the game link */
+.callout {
+    background-color: #fdf3d8;
+    border-left: 6px solid #f2b134;
+    padding: 14px 20px;
+}
+
+.game-button {
+    display: inline-block;
+    background-color: #111827;
+    color: #39ff14;
+    font-family: "Courier New", monospace;
+    font-weight: bold;
+    padding: 12px 22px;
+    border: 2px solid #39ff14;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.game-button:hover {
+    background-color: #39ff14;
+    color: #111827;
+    text-decoration: none;
+}
+
+/* 10. Footer */
+.footer {
+    background-color: #2f4f2f;
+    color: #f4f1e8;
+    text-align: center;
+    padding: 18px;
+}
+
+.footer a {
+    color: #f2d98a;
+}
+
+/* Small screens: stop floating the photo */
+@media (max-width: 640px) {
+    .photo-right {
+        float: none;
+        display: block;
+        width: 100%;
+        margin: 0 0 15px 0;
+    }
+}
